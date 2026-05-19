@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { MenuLink, TextButton, ToggleButton } from './components/ui';
 
 const facialTreatmentImage = new URL('./assets/facial-treatment.jpg', import.meta.url).href;
+const heroBotanicalPortraitImage = new URL('./assets/hero-botanical-portrait.png', import.meta.url).href;
 const spaMaskImage = new URL('./assets/spa-mask.jpg', import.meta.url).href;
 const skincareProductImage = new URL('./assets/skincare-product.jpg', import.meta.url).href;
 const clinicFacialImage = new URL('./assets/clinic-facial.jpg', import.meta.url).href;
@@ -432,7 +433,7 @@ function App() {
       </div>
 
       <section id="top" className="hero-section" data-melius-ui-id="hero-section">
-        <img className="hero-image" src={spaMaskImage} alt={t.hero.imageAlt} data-melius-ui-id="hero-image" />
+        <img className="hero-image" src={heroBotanicalPortraitImage} alt={t.hero.imageAlt} data-melius-ui-id="hero-image" />
         <div className="hero-shade" />
         <p className="hero-mood" data-melius-ui-id="hero-mood">
           {t.mood}

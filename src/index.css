@@ -953,8 +953,8 @@ button {
   }
 
   .hero-image {
-    object-position: 45% center;
-    transform: scale(1.16);
+    object-position: 70% center;
+    transform: scale(1.12);
   }
 
   .hero-mood {
