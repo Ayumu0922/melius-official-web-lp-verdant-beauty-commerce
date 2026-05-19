@@ -1,0 +1,23 @@
+Reference: https://loiseau.framer.website/
+
+This UI-only Melius template recreates the structure and visual density of a Framer beauty commerce landing page while replacing the original brand, copy, and imagery with editable sample content.
+
+Use this template for:
+- Editorial beauty and cosmetics e-commerce pages
+- Photo-led brand launches
+- Skincare collection landing pages
+
+Important behavior:
+- Supports Japanese and English in one site.
+- Reads locale/lang/language/melius_locale query parameters before localStorage.
+- Supports light and dark theme through theme/themeMode/colorScheme/melius_theme query parameters.
+- Keeps all visible sections UI-only. Do not add platform actions, app specs, authentication, checkout, or data bindings unless the user asks for runtime behavior later.
+
+Visual direction:
+- Fixed compact white header over a full-bleed hero image
+- Lime campaign ticker
+- Centered atelier statement with paired images
+- Alternating full-width category splits
+- Deep green editorial collage
+- Halftone poster image block
+- Flat product grid and large brand rows
